@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UnityProjects\\FallenKingdom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A7E594B-9EEA-BEA3-CC54-A8F3624BE944}|Assembly-CSharp.csproj|d:\\unityprojects\\fallenkingdom\\assets\\_bscripts\\enemies\\enemytype1\\movement\\enemymovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A7E594B-9EEA-BEA3-CC54-A8F3624BE944}|Assembly-CSharp.csproj|solutionrelative:assets\\_bscripts\\enemies\\enemytype1\\movement\\enemymovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A7E594B-9EEA-BEA3-CC54-A8F3624BE944}|Assembly-CSharp.csproj|d:\\unityprojects\\fallenkingdom\\assets\\_bscripts\\enemies\\enemytype1\\enemy1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A7E594B-9EEA-BEA3-CC54-A8F3624BE944}|Assembly-CSharp.csproj|solutionrelative:assets\\_bscripts\\enemies\\enemytype1\\enemy1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A7E594B-9EEA-BEA3-CC54-A8F3624BE944}|Assembly-CSharp.csproj|d:\\unityprojects\\fallenkingdom\\assets\\_bscripts\\enemies\\ienemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A7E594B-9EEA-BEA3-CC54-A8F3624BE944}|Assembly-CSharp.csproj|solutionrelative:assets\\_bscripts\\enemies\\ienemy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IEnemy.cs",
+              "DocumentMoniker": "D:\\UnityProjects\\FallenKingdom\\Assets\\_bScripts\\Enemies\\IEnemy.cs",
+              "RelativeDocumentMoniker": "Assets\\_bScripts\\Enemies\\IEnemy.cs",
+              "ToolTip": "D:\\UnityProjects\\FallenKingdom\\Assets\\_bScripts\\Enemies\\IEnemy.cs",
+              "RelativeToolTip": "Assets\\_bScripts\\Enemies\\IEnemy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T15:35:10.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Enemy1.cs",
+              "DocumentMoniker": "D:\\UnityProjects\\FallenKingdom\\Assets\\_bScripts\\Enemies\\EnemyType1\\Enemy1.cs",
+              "RelativeDocumentMoniker": "Assets\\_bScripts\\Enemies\\EnemyType1\\Enemy1.cs",
+              "ToolTip": "D:\\UnityProjects\\FallenKingdom\\Assets\\_bScripts\\Enemies\\EnemyType1\\Enemy1.cs",
+              "RelativeToolTip": "Assets\\_bScripts\\Enemies\\EnemyType1\\Enemy1.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T15:34:33.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnemyMovement.cs",
+              "DocumentMoniker": "D:\\UnityProjects\\FallenKingdom\\Assets\\_bScripts\\Enemies\\EnemyType1\\Movement\\EnemyMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\_bScripts\\Enemies\\EnemyType1\\Movement\\EnemyMovement.cs",
+              "ToolTip": "D:\\UnityProjects\\FallenKingdom\\Assets\\_bScripts\\Enemies\\EnemyType1\\Movement\\EnemyMovement.cs",
+              "RelativeToolTip": "Assets\\_bScripts\\Enemies\\EnemyType1\\Movement\\EnemyMovement.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T15:33:55.929Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
